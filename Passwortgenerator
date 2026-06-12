@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Passwortgenerator</title>
+    <link rel="stylesheet" href="Passwortgenerator.css">
+</head>
+<body>
+
+    <div class="card">
+
+        <h2>Passwortgenerator</h2>
+
+        <p id="passwort-anzeige">Hier steht bald das Passwort</p>
+
+        <button id="generieren">Generiere ein Passwort</button>
+
+    </div>
+
+        <script src="script.js"></script>
+
+</body>
+</html>
